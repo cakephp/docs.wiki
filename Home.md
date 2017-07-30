@@ -1,3 +1,3 @@
 ## Translation Rules
 
-- Japanese Translation Rules
+- [[Japanese Translation Rules]]
